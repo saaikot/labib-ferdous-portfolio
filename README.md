@@ -1,4 +1,6 @@
 # Labib Ferdous — Portfolio
+Project order: the `order` field (1 shows first)
+
 Run: `npm install` then `npm run dev`
 
 - Personal details: `src/lib/site.ts`

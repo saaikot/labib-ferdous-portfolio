@@ -15,6 +15,7 @@ export default async function Project(props: Props) {
     <h1>{p.title}</h1><p>{p.summary}</p>
     {/* Content comes only from files in this repository */}
     <div dangerouslySetInnerHTML={{ __html: marked.parse(p.body) as string }} />
-    {p.link && <a className="text-accent" href={p.link} target="_blank" rel="noopener noreferrer">Visit project</a>}
+    {p.link && <a className="text-accent" href={p.link} target="_blank" rel="noopener noreferrer">Live demo</a>}
+    {p.code && <a className="ml-5 text-accent" href={p.code} target="_blank" rel="noopener noreferrer">Source code</a>}
   </article>);
 }
